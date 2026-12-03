@@ -1378,3 +1378,20 @@ html, body { height: auto; }
 .sn-member__img--photo { overflow: hidden; background: #eef1f5; }
 .sn-member__img--photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 .sn-member-empty { grid-column: 1 / -1; padding: 48px 16px; text-align: center; color: #6b7684; }
+.sn-greeting__photo--real { overflow: hidden; background: #f3f5f8; }
+.sn-greeting__photo--real img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.sn-statue { margin: 28px 0; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.sn-statue img { width: min(260px, 70%); border-radius: 12px; }
+.sn-statue figcaption { font-size: 15px; color: #58616a; text-align: center; }
+.sn-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 20px 16px; margin-top: 20px; }
+.sn-person { text-align: center; }
+.sn-person img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 12px; background: #eef1f5; display: block; margin-bottom: 10px; }
+.sn-person .krds-badge { margin-bottom: 6px; }
+.sn-person__role { font-size: 14px; color: #58616a; }
+.sn-person__name { font-size: 18px; font-weight: 700; color: #1d2a3a; }
+.sn-winner__img--photo { overflow: hidden; background: #eef1f5; }
+.sn-winner__img--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sn-award-group { margin: 20px 0 28px; }
+.sn-award-group img { width: 100%; border-radius: 14px; display: block; }
+.sn-award-group figcaption { margin-top: 8px; font-size: 15px; color: #58616a; text-align: center; }
+.sn-past__note { margin-top: 12px; font-size: 14px; color: #6b7684; }

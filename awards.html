@@ -16,7 +16,7 @@
 <!-- KRDS 컴포넌트 키트 -->
 <link rel="stylesheet" href="assets/krds/css/component/output.css">
 <!-- 새농민 사이트 전용 스타일 -->
-<link rel="stylesheet" href="assets/css/site.css?v=20261203111610">
+<link rel="stylesheet" href="assets/css/site.css?v=20261203113247">
 </head>
 <body>
 
@@ -315,63 +315,288 @@
 		</nav>
 
 		<div class="sn-content">
+			<div class="sn-award-month" data-m="0">
 			<div class="sn-month-nav">
-				<a href="#" class="krds-btn medium icon border" title="2026년 10월 보기"><span class="sr-only">이전 달</span><i class="svg-icon ico-angle left"></i></a>
+				<button type="button" class="krds-btn medium icon border" data-go="1" title="2026년 10월 보기"><span class="sr-only">이전 달</span><i class="svg-icon ico-angle left"></i></button>
 				<h3 class="sn-month-nav__title">2026년 <strong>11월</strong> 이달의 새농민</h3>
 				<span class="krds-btn medium icon border disabled" aria-disabled="true"><span class="sr-only">다음 달 (없음)</span><i class="svg-icon ico-angle right"></i></span>
 			</div>
-			<p class="sn-month-nav__desc">선정일 2026.11.05 · 총 4가구 <span class="sn-draft">수상자·공적 예시</span></p>
-
+			<p class="sn-month-nav__desc">선정일 2026.11.05 · 총 21가구</p>
+			<figure class="sn-award-group"><img src="content/monthly/202611/단체.jpg" alt="2026년 11월 이달의 새농민상 단체 사진" loading="lazy"><figcaption>2026년 11월 이달의 새농민상 시상식 단체 사진</figcaption></figure>
 			<ul class="sn-winners">
-				<li class="sn-winner">
-					<div class="sn-winner__img sn-ph sn-ph--1" role="img" aria-label="햇살들녘농장 사진 자리"></div>
-					<div class="sn-winner__body">
-						<span class="krds-badge bg-light-success">경기 이천시 · 벼</span>
-						<p class="sn-winner__name">김○○ · 이○○ <span>부부</span></p>
-						<p class="sn-winner__farm">햇살들녘농장</p>
-						<p class="sn-winner__merit">친환경 우렁이 농법으로 쌀 품질을 높이고, 지역 청년농 3명에게 영농 기술을 전수했습니다.</p>
-					</div>
-				</li>
-				<li class="sn-winner">
-					<div class="sn-winner__img sn-ph sn-ph--2" role="img" aria-label="감홍과수원 사진 자리"></div>
-					<div class="sn-winner__body">
-						<span class="krds-badge bg-light-success">충북 충주시 · 사과</span>
-						<p class="sn-winner__name">박○○ · 최○○ <span>부부</span></p>
-						<p class="sn-winner__farm">감홍과수원</p>
-						<p class="sn-winner__merit">고품질 ‘감홍’ 사과 브랜드화로 농가 소득을 높이고, 작목반 공동 선별을 이끌었습니다.</p>
-					</div>
-				</li>
-				<li class="sn-winner">
-					<div class="sn-winner__img sn-ph sn-ph--3" role="img" aria-label="푸른목장 사진 자리"></div>
-					<div class="sn-winner__body">
-						<span class="krds-badge bg-light-success">전남 해남군 · 한우</span>
-						<p class="sn-winner__name">정○○ · 한○○ <span>부부</span></p>
-						<p class="sn-winner__farm">푸른목장</p>
-						<p class="sn-winner__merit">스마트 축사 도입으로 사육 환경을 개선하고, 마을 복지시설에 꾸준히 나눔을 실천했습니다.</p>
-					</div>
-				</li>
-				<li class="sn-winner">
-					<div class="sn-winner__img sn-ph sn-ph--4" role="img" aria-label="귤빛농원 사진 자리"></div>
-					<div class="sn-winner__body">
-						<span class="krds-badge bg-light-success">제주 서귀포시 · 감귤</span>
-						<p class="sn-winner__name">강○○ · 오○○ <span>부부</span></p>
-						<p class="sn-winner__farm">귤빛농원</p>
-						<p class="sn-winner__merit">타이벡 재배와 체험 농장 운영으로 6차 산업화에 앞장섰습니다.</p>
-					</div>
-				</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/강원.jpg" alt="강원 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">강원</span><p class="sn-winner__farm">강원 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경기_용인.jpg" alt="경기 용인 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 용인</span><p class="sn-winner__farm">경기 용인 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경기_이천.jpg" alt="경기 이천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 이천</span><p class="sn-winner__farm">경기 이천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경남_밀양.jpg" alt="경남 밀양 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 밀양</span><p class="sn-winner__farm">경남 밀양 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경남_합천.jpg" alt="경남 합천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 합천</span><p class="sn-winner__farm">경남 합천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경북_경산.jpg" alt="경북 경산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 경산</span><p class="sn-winner__farm">경북 경산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경북_상주.jpg" alt="경북 상주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 상주</span><p class="sn-winner__farm">경북 상주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/경북_예천.jpg" alt="경북 예천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 예천</span><p class="sn-winner__farm">경북 예천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/부산.jpg" alt="부산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">부산</span><p class="sn-winner__farm">부산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/서울.jpg" alt="서울 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">서울</span><p class="sn-winner__farm">서울 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/울산.jpg" alt="울산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">울산</span><p class="sn-winner__farm">울산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전남_나주.jpg" alt="전남 나주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 나주</span><p class="sn-winner__farm">전남 나주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전남_목포신안.jpg" alt="전남 목포신안 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 목포신안</span><p class="sn-winner__farm">전남 목포신안 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전남_영광.jpg" alt="전남 영광 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 영광</span><p class="sn-winner__farm">전남 영광 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전남_영암.jpg" alt="전남 영암 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 영암</span><p class="sn-winner__farm">전남 영암 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전북_고창.jpg" alt="전북 고창 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전북 고창</span><p class="sn-winner__farm">전북 고창 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/전북_진안.jpg" alt="전북 진안 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전북 진안</span><p class="sn-winner__farm">전북 진안 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/충남_아산.jpg" alt="충남 아산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 아산</span><p class="sn-winner__farm">충남 아산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/충남_홍성.jpg" alt="충남 홍성 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 홍성</span><p class="sn-winner__farm">충남 홍성 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/충북_괴산.jpg" alt="충북 괴산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충북 괴산</span><p class="sn-winner__farm">충북 괴산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202611/충북_충주.jpg" alt="충북 충주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충북 충주</span><p class="sn-winner__farm">충북 충주 수상 농가</p></div>
+					</li>
 			</ul>
+			</div>
+			<div class="sn-award-month" data-m="1" hidden>
+			<div class="sn-month-nav">
+				<button type="button" class="krds-btn medium icon border" data-go="2" title="2026년 9월 보기"><span class="sr-only">이전 달</span><i class="svg-icon ico-angle left"></i></button>
+				<h3 class="sn-month-nav__title">2026년 <strong>10월</strong> 이달의 새농민</h3>
+				<button type="button" class="krds-btn medium icon border" data-go="0" title="2026년 11월 보기"><span class="sr-only">다음 달</span><i class="svg-icon ico-angle right"></i></button>
+			</div>
+			<p class="sn-month-nav__desc">선정일 2026.10.26 · 총 21가구</p>
+			<figure class="sn-award-group"><img src="content/monthly/202610/단체.jpg" alt="2026년 10월 이달의 새농민상 단체 사진" loading="lazy"><figcaption>2026년 10월 이달의 새농민상 시상식 단체 사진</figcaption></figure>
+			<ul class="sn-winners">
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/강원_평창.jpg" alt="강원 평창 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">강원 평창</span><p class="sn-winner__farm">강원 평창 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/강원_홍천.jpg" alt="강원 홍천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">강원 홍천</span><p class="sn-winner__farm">강원 홍천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경기_양주.jpg" alt="경기 양주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 양주</span><p class="sn-winner__farm">경기 양주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경기_여주.jpg" alt="경기 여주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 여주</span><p class="sn-winner__farm">경기 여주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경기_평택.jpg" alt="경기 평택 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 평택</span><p class="sn-winner__farm">경기 평택 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경남_함양.jpg" alt="경남 함양 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 함양</span><p class="sn-winner__farm">경남 함양 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경남_합천.jpg" alt="경남 합천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 합천</span><p class="sn-winner__farm">경남 합천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경북_영천.jpg" alt="경북 영천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 영천</span><p class="sn-winner__farm">경북 영천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경북_칠곡.jpg" alt="경북 칠곡 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 칠곡</span><p class="sn-winner__farm">경북 칠곡 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/경북_포항.jpg" alt="경북 포항 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 포항</span><p class="sn-winner__farm">경북 포항 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/부산.jpg" alt="부산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">부산</span><p class="sn-winner__farm">부산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/인천.jpg" alt="인천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">인천</span><p class="sn-winner__farm">인천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/전남_영광.jpg" alt="전남 영광 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 영광</span><p class="sn-winner__farm">전남 영광 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/전남_장성.jpg" alt="전남 장성 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 장성</span><p class="sn-winner__farm">전남 장성 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/전북_군산.jpg" alt="전북 군산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전북 군산</span><p class="sn-winner__farm">전북 군산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/전북_순창.jpg" alt="전북 순창 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전북 순창</span><p class="sn-winner__farm">전북 순창 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/제주_대정농협.jpg" alt="제주 대정농협 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">제주 대정농협</span><p class="sn-winner__farm">제주 대정농협 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/제주_서귀포축산.jpg" alt="제주 서귀포축산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">제주 서귀포축산</span><p class="sn-winner__farm">제주 서귀포축산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/충남_공주.jpg" alt="충남 공주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 공주</span><p class="sn-winner__farm">충남 공주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/충남_예산.jpg" alt="충남 예산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 예산</span><p class="sn-winner__farm">충남 예산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202610/충북_진천.jpg" alt="충북 진천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충북 진천</span><p class="sn-winner__farm">충북 진천 수상 농가</p></div>
+					</li>
+			</ul>
+			</div>
+			<div class="sn-award-month" data-m="2" hidden>
+			<div class="sn-month-nav">
+				<span class="krds-btn medium icon border disabled" aria-disabled="true"><span class="sr-only">이전 달 (없음)</span><i class="svg-icon ico-angle left"></i></span>
+				<h3 class="sn-month-nav__title">2026년 <strong>9월</strong> 이달의 새농민</h3>
+				<button type="button" class="krds-btn medium icon border" data-go="1" title="2026년 10월 보기"><span class="sr-only">다음 달</span><i class="svg-icon ico-angle right"></i></button>
+			</div>
+			<p class="sn-month-nav__desc">선정일 2026.09.03 · 총 16가구</p>
+			<figure class="sn-award-group"><img src="content/monthly/202609/단체.jpg" alt="2026년 9월 이달의 새농민상 단체 사진" loading="lazy"><figcaption>2026년 9월 이달의 새농민상 시상식 단체 사진</figcaption></figure>
+			<ul class="sn-winners">
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/강원.jpg" alt="강원 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">강원</span><p class="sn-winner__farm">강원 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경기_고양.jpg" alt="경기 고양 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 고양</span><p class="sn-winner__farm">경기 고양 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경기_이천.jpg" alt="경기 이천 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경기 이천</span><p class="sn-winner__farm">경기 이천 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경남_창녕.jpg" alt="경남 창녕 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 창녕</span><p class="sn-winner__farm">경남 창녕 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경남_하동.jpg" alt="경남 하동 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경남 하동</span><p class="sn-winner__farm">경남 하동 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경북_구미.jpg" alt="경북 구미 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 구미</span><p class="sn-winner__farm">경북 구미 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경북_문경.jpg" alt="경북 문경 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 문경</span><p class="sn-winner__farm">경북 문경 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/경북_울진.jpg" alt="경북 울진 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">경북 울진</span><p class="sn-winner__farm">경북 울진 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/울산.jpg" alt="울산 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">울산</span><p class="sn-winner__farm">울산 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/전남_고흥.jpg" alt="전남 고흥 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 고흥</span><p class="sn-winner__farm">전남 고흥 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/전남_진도.jpg" alt="전남 진도 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전남 진도</span><p class="sn-winner__farm">전남 진도 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/전북_김제.jpg" alt="전북 김제 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">전북 김제</span><p class="sn-winner__farm">전북 김제 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/제주.jpg" alt="제주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">제주</span><p class="sn-winner__farm">제주 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/충남_보령.jpg" alt="충남 보령 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 보령</span><p class="sn-winner__farm">충남 보령 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/충남_부여.jpg" alt="충남 부여 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충남 부여</span><p class="sn-winner__farm">충남 부여 수상 농가</p></div>
+					</li>
+					<li class="sn-winner">
+						<div class="sn-winner__img sn-winner__img--photo"><img src="content/monthly/202609/충북_충주.jpg" alt="충북 충주 수상 농가" loading="lazy"></div>
+						<div class="sn-winner__body"><span class="krds-badge bg-light-success">충북 충주</span><p class="sn-winner__farm">충북 충주 수상 농가</p></div>
+					</li>
+			</ul>
+			</div>
 
 			<section class="sn-past" aria-labelledby="past-title">
-				<h3 id="past-title" class="sn-block__sub">지난 수상자 보기</h3>
+				<h3 id="past-title" class="sn-block__sub">월별 수상자 보기</h3>
 				<ul class="sn-past__list">
-				<li><a href="#"><span class="sn-past__month">2026년 10월</span><span class="sn-past__cnt">4가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
-				<li><a href="#"><span class="sn-past__month">2026년 9월</span><span class="sn-past__cnt">4가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
-				<li><a href="#"><span class="sn-past__month">2026년 8월</span><span class="sn-past__cnt">3가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
-				<li><a href="#"><span class="sn-past__month">2026년 7월</span><span class="sn-past__cnt">4가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
-				<li><a href="#"><span class="sn-past__month">2026년 6월</span><span class="sn-past__cnt">4가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
-				<li><a href="#"><span class="sn-past__month">2026년 5월</span><span class="sn-past__cnt">3가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
+				<li><a href="#" data-go="0"><span class="sn-past__month">2026년 11월</span><span class="sn-past__cnt">21가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
+				<li><a href="#" data-go="1"><span class="sn-past__month">2026년 10월</span><span class="sn-past__cnt">21가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
+				<li><a href="#" data-go="2"><span class="sn-past__month">2026년 9월</span><span class="sn-past__cnt">16가구 수상</span><i class="svg-icon ico-angle right" aria-hidden="true"></i></a></li>
 				</ul>
+				<p class="sn-past__note">이전 달 수상자는 기존 누리집 자료를 옮기는 대로 추가됩니다.</p>
 			</section>
+			<script>
+			document.addEventListener('click', function (e) {
+				var b = e.target.closest('[data-go]'); if (!b) return; e.preventDefault();
+				document.querySelectorAll('.sn-award-month').forEach(function (m) { m.hidden = m.dataset.m !== b.dataset.go; });
+				document.querySelector('.sn-award-month:not([hidden])').scrollIntoView({behavior: 'smooth', block: 'start'});
+			});
+			</script>
 		</div>
 	</div>
 </main>
@@ -418,6 +643,6 @@
 </div>
 
 <script src="assets/krds/js/component/ui-script.js"></script>
-<script src="assets/js/site.js?v=20261203111610"></script>
+<script src="assets/js/site.js?v=20261203113247"></script>
 </body>
 </html>
