@@ -1367,3 +1367,14 @@ html, body { height: auto; }
 	.sn-sign__info div { grid-template-columns: 9rem minmax(0, 1fr); font-size: 1.6rem; }
 	.sn-table .c-src { width: auto; }
 }
+
+/* ── 기존 누리집에서 옮겨 온 실제 게시물 ── */
+.sn-gallery__img--photo { overflow: hidden; background: var(--krds-light-color-surface-secondary, #eef1f5); }
+.sn-gallery__img--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sn-view__body--import img { max-width: 100%; height: auto; display: block; margin: 16px auto; border-radius: 8px; }
+.sn-view__body--import table { max-width: 100%; }
+.sn-view__body--import p { margin: 0 0 .6em; }
+.sn-file.etc { background: #6b7684; }
+.sn-member__img--photo { overflow: hidden; background: #eef1f5; }
+.sn-member__img--photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.sn-member-empty { grid-column: 1 / -1; padding: 48px 16px; text-align: center; color: #6b7684; }

@@ -101,7 +101,7 @@
 			</form>
 
 			<div class="sn-list-head">
-				<p class="sn-total">검색 결과 <strong>1,284</strong>명</p>
+				<p class="sn-total" id="sn-member-total" aria-live="polite">검색 결과 <strong>0</strong>명</p>
 				<label for="m-sort" class="sr-only">정렬</label>
 				<select id="m-sort" class="krds-form-select-sort medium">
 					<option>최근 수상순</option>
@@ -110,122 +110,18 @@
 				</select>
 			</div>
 
-			<ul class="sn-members">
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--1" role="img" aria-label="햇살들녘농장 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2026.11 수상</span></div>
-							<p class="sn-member__name">김○○ · 이○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>경기 이천시</dd></div>
-								<div><dt>농장</dt><dd>햇살들녘농장</dd></div>
-								<div><dt>주작목</dt><dd>벼</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--2" role="img" aria-label="감홍과수원 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2026.10 수상</span></div>
-							<p class="sn-member__name">박○○ · 최○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>충북 충주시</dd></div>
-								<div><dt>농장</dt><dd>감홍과수원</dd></div>
-								<div><dt>주작목</dt><dd>사과</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--3" role="img" aria-label="푸른목장 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2026.09 수상</span></div>
-							<p class="sn-member__name">정○○ · 한○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>전남 해남군</dd></div>
-								<div><dt>농장</dt><dd>푸른목장</dd></div>
-								<div><dt>주작목</dt><dd>한우</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--4" role="img" aria-label="귤빛농원 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-point">제61회 본상</span><span class="sn-member__ym">2026.05 수상</span></div>
-							<p class="sn-member__name">강○○ · 오○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>제주 서귀포시</dd></div>
-								<div><dt>농장</dt><dd>귤빛농원</dd></div>
-								<div><dt>주작목</dt><dd>감귤</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--1" role="img" aria-label="곶감마을농원 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2025.12 수상</span></div>
-							<p class="sn-member__name">윤○○ · 서○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>경북 상주시</dd></div>
-								<div><dt>농장</dt><dd>곶감마을농원</dd></div>
-								<div><dt>주작목</dt><dd>감</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--2" role="img" aria-label="고랭지채소농장 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2025.08 수상</span></div>
-							<p class="sn-member__name">조○○ · 임○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>강원 평창군</dd></div>
-								<div><dt>농장</dt><dd>고랭지채소농장</dd></div>
-								<div><dt>주작목</dt><dd>배추</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--3" role="img" aria-label="딸기향기농장 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-success">이달의 새농민</span><span class="sn-member__ym">2025.03 수상</span></div>
-							<p class="sn-member__name">신○○ · 권○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>충남 논산시</dd></div>
-								<div><dt>농장</dt><dd>딸기향기농장</dd></div>
-								<div><dt>주작목</dt><dd>딸기</dd></div>
-							</dl>
-						</div>
-					</li>
-					<li class="sn-member">
-						<div class="sn-member__img sn-ph sn-ph--4" role="img" aria-label="수박골농장 사진 자리"></div>
-						<div class="sn-member__body">
-							<div class="sn-member__badges"><span class="krds-badge bg-light-point">제59회 본상</span><span class="sn-member__ym">2024.07 수상</span></div>
-							<p class="sn-member__name">황○○ · 문○○ <span>부부</span></p>
-							<dl class="sn-member__info">
-								<div><dt>지역</dt><dd>경남 함안군</dd></div>
-								<div><dt>농장</dt><dd>수박골농장</dd></div>
-								<div><dt>주작목</dt><dd>수박</dd></div>
-							</dl>
-						</div>
-					</li>
+			<ul class="sn-members" id="sn-member-list">
+
 			</ul>
 
 			<p class="sn-privacy-note">
 				개인정보 보호를 위해 이름 일부를 가려서 보여드립니다. 연락처 등 자세한 정보는 회원 로그인 후 확인할 수 있습니다.
 			</p>
 
-			<div class="krds-pagination sn-paging">
-				<span class="page-navi prev disabled">이전</span>
-				<div class="page-links">
-					<a class="page-link active" href="#" aria-current="page"><span class="sr-only">현재페이지 </span>1</a>
-					<a class="page-link" href="#">2</a>
-					<a class="page-link" href="#">3</a>
-					<a class="page-link" href="#">4</a>
-					<a class="page-link" href="#">5</a>
-					<span class="page-link link-dot"></span>
-					<a class="page-link" href="#">161</a>
-				</div>
-				<a class="page-navi next" href="#">다음</a>
-			</div>
+			<div class="krds-pagination sn-paging" id="sn-member-paging"></div>
 		</div>
 	</div>
 </main>
+<script src="content/members/members_full.js?v={{ver}}" onerror="this.remove()"></script>
+<script src="content/members/members.js?v={{ver}}"></script>
+<script src="assets/js/find.js?v={{ver}}"></script>

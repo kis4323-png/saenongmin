@@ -37,6 +37,6 @@ for i, (name, region, farm, crop, ym, award) in enumerate(MEMBERS):
 opts = "\n".join(f"\t\t\t\t\t\t\t<option>{r}</option>" for r in REGIONS)
 
 template = (ROOT / "tools" / "find_template.html").read_text(encoding="utf-8")
-page = template.replace("@@REGIONS@@", opts).replace("@@CARDS@@", "\n".join(cards))
+page = template.replace("@@REGIONS@@", opts).replace("@@CARDS@@", "")  # 카드는 assets/js/find.js 가 검색 데이터로 그립니다
 (ROOT / "src" / "pages" / "find.html").write_text(page, encoding="utf-8")
 print("made src/pages/find.html")

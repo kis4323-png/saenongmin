@@ -184,6 +184,14 @@ PAGES = {
 }
 
 
+# 기존 누리집에서 옮겨 온 실제 게시물 상세 화면 (tools/make_real_posts.py 가 만듦)
+_gen = ROOT / "tools" / "generated_pages.json"
+if _gen.exists():
+    import json
+    for _name, _v in json.loads(_gen.read_text(encoding="utf-8")).items():
+        PAGES[_name] = tuple(_v)
+
+
 def build_header(title, desc, menu, nav_href):
     h = (SRC / "partials" / "header.html").read_text(encoding="utf-8")
     h = h.replace("{{title}}", title).replace("{{description}}", desc)
