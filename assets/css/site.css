@@ -1395,3 +1395,7 @@ html, body { height: auto; }
 .sn-award-group img { width: 100%; border-radius: 14px; display: block; }
 .sn-award-group figcaption { margin-top: 8px; font-size: 15px; color: #58616a; text-align: center; }
 .sn-past__note { margin-top: 12px; font-size: 14px; color: #6b7684; }
+
+/* 첫 화면 이달의 새농민: 실제 수상 사진 */
+.sn-award__img--photo { overflow: hidden; background: #e9eef5; }
+.sn-award__img--photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; }
